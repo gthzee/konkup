@@ -177,7 +177,7 @@ license notices when distributing.
 
 könkup is a rebuilt successor to
 **MozBackupSharp**, itself a .NET successor to the original
-[MozBackup](https://github.com/JasnaPaka/mozbackup) by Francis Gastellu.
+[MozBackup](https://github.com/JasnaPaka/mozbackup) by Pavel Cvrček.
 Archive formats remain compatible with both.
 
 The icon artwork is the Material Design Icons “folder-sync” glyph
